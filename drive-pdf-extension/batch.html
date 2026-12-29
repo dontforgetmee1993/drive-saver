@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tải cả thư mục</title>
+    <link rel="icon" href="icons/32.png" />
+    <link rel="stylesheet" href="batch.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="title"></h1>
+      <p id="summary" role="status"></p>
+      <progress id="bar" value="0" max="1" hidden></progress>
+      <div class="controls">
+        <button id="start" class="primary">Bắt đầu tải</button>
+        <button id="stop" hidden>Dừng</button>
+        <label>
+          Chất lượng video
+          <select id="quality">
+            <option value="max">Cao nhất</option>
+            <option value="1080">Tối đa 1080p</option>
+            <option value="720">Tối đa 720p</option>
+            <option value="480">Tối đa 480p</option>
+            <option value="360">Tối đa 360p</option>
+          </select>
+        </label>
+        <span class="picks">
+          Chọn:
+          <button data-pick="new">Chưa tải</button>
+          <button data-pick="pdf">Chỉ PDF</button>
+          <button data-pick="video">Chỉ video</button>
+          <button data-pick="none">Bỏ hết</button>
+        </span>
+      </div>
+      <p class="hint">Mỗi file được mở trong một cửa sổ riêng. Đừng thu nhỏ hoặc che kín cửa sổ đó khi đang lưu PDF; che thì nó tạm dừng, hiện lại thì chạy tiếp.</p>
+    </header>
+    <ol id="files"></ol>
+    <script src="shared.js"></script>
+    <script src="batch.js"></script>
+  </body>
+</html>
